@@ -4,5 +4,5 @@ The backend that holds the HACKING modules
 
 So far there is one module: Wifi, and still under construction
 
-**Modules**
+**Modules** \
 Wifi
